@@ -18,13 +18,13 @@ CFBundleURLTypes -> CFBundleURLName -> CFBundleURLSchemes -> {app_id}
 
  ```swift
 func application(application: UIApplication, didFinishLaunchingWithOptions launchOptions: [NSObject: AnyObject]?) -> Bool {
-   let client = Client(clientID:       "FOO.................FOO",
-                        clientSecret:   "BAR.................BAR",
-                        redirectURL:    "testapp123://foursquare")
-   var configuration = Configuration(client:client)
-   configuration.mode = "foursquare" // or "swarm"
-   configuration.shouldControllNetworkActivityIndicator = true
-   Session.setupSharedSessionWithConfiguration(configuration)
-   return true
-    }
+       let client = Client(clientID:       "FOO.................FOO",
+                           clientSecret:   "BAR.................BAR",
+                           redirectURL:    "testapp123://foursquare")
+       var configuration = Configuration(client:client)
+       configuration.mode = "foursquare" // or "swarm"
+       configuration.shouldControllNetworkActivityIndicator = true
+       Session.setupSharedSessionWithConfiguration(configuration)
+       return true
+}
 ```
